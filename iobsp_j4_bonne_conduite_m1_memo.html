@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fiche mémo — Les règles de bonne conduite</title><style>
+:root{--prune:#8C1E70;--prune-fonce:#5E1349;--prune-clair:#F4E6EE;--accent:#C77BAA;
+ --vert:#283C28;--gris:#3C3C3C;--gris-moyen:#8A7A85;--filet:#E8DCE5;--creme:#FAF6F8;
+ --ok:#2F7A4F;--ko:#B23B3B;--amb:#B5852A;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--creme);color:var(--gris);
+ font-family:"Nunito","Segoe UI",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.62}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px 60px}
+header.bandeau{background:var(--prune-fonce);color:#fff;padding:18px 0;border-bottom:4px solid var(--accent)}
+header.bandeau .wrap{padding-bottom:0}
+.chapitre{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#EAD3E3}
+.chapitre span{color:var(--accent);margin:0 6px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:27px;line-height:1.25;margin:8px 0 4px;color:#fff}
+.sous{color:#EAD3E3;font-size:14.5px;margin:0}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:20px;color:var(--prune-fonce);
+ margin:34px 0 0;padding-bottom:8px;border-bottom:2px solid var(--filet)}
+h2 .num{color:var(--accent);margin-right:8px}
+h3{font-size:15px;color:var(--vert);margin:20px 0 8px;letter-spacing:.02em}
+.carte{background:#fff;border:1px solid var(--filet);border-radius:10px;padding:20px 22px;margin:18px 0;
+ box-shadow:0 1px 2px rgba(94,19,73,.05)}
+.enc{background:var(--prune-clair);border-left:5px solid var(--prune);padding:14px 18px;
+ border-radius:0 8px 8px 0;margin:18px 0;font-size:15.2px}
+.enc .t{display:block;font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;
+ font-weight:800;color:var(--prune-fonce);margin-bottom:6px}
+.enc.al{background:#FBF4F4;border-left-color:var(--ko)}.enc.al .t{color:var(--ko)}
+.enc.ci{background:#FCF8F0;border-left-color:var(--amb)}.enc.ci .t{color:#8A6418}
+.situ{background:#FCF9FB;border:1px dashed var(--filet);border-radius:8px;padding:16px 18px;margin:16px 0;font-size:15.2px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.duo>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:15px 17px;font-size:14.8px}
+.duo .h{font-weight:800;color:var(--prune-fonce);margin-bottom:7px;font-size:14.5px}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.tri>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:14px 15px;font-size:14.3px}
+.quad{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}
+.quad>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:12px 13px;font-size:13.6px}
+.quad .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13px;
+ text-transform:uppercase;letter-spacing:.04em}
+.tri .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13.5px;
+ text-transform:uppercase;letter-spacing:.05em}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.8px;background:#fff}
+th,td{border:1px solid var(--filet);padding:9px 12px;text-align:left}
+thead th{background:var(--prune-clair);color:var(--prune-fonce);font-size:13.5px}
+tbody th{font-weight:600;color:var(--gris)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.tot td,tr.tot th{background:#FBF3F8;font-weight:800;color:var(--prune-fonce)}
+.dl{display:inline-flex;align-items:center;gap:9px;background:var(--prune);color:#fff;text-decoration:none;
+ padding:11px 20px;border-radius:8px;font-weight:700;font-size:15px;margin:20px 0 4px}
+.dl:hover{background:var(--prune-fonce)}
+ol.q{padding-left:0;list-style:none;counter-reset:q}
+ol.q>li{margin:16px 0;padding-left:38px;position:relative}
+ol.q>li::before{counter-increment:q;content:counter(q);position:absolute;left:0;top:1px;
+ width:26px;height:26px;border-radius:50%;background:var(--prune-clair);color:var(--prune-fonce);
+ font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+b,strong{color:var(--vert)}
+footer{text-align:center;font-size:12.5px;color:var(--gris-moyen);padding:26px 18px 12px;
+ border-top:1px solid var(--filet);margin-top:44px}
+@media(max-width:860px){.quad{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.duo,.tri,.quad{grid-template-columns:1fr}h1{font-size:22px}}
+@media print{body{background:#fff}.dl{display:none}header.bandeau{background:#5E1349 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+td{vertical-align:top}td:first-child{white-space:nowrap}.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}.tri>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:14px 15px;font-size:14.3px}.tri .h,.duo .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13.5px;text-transform:uppercase;letter-spacing:.05em}.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}.duo>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:15px 17px;font-size:14.8px}@media(max-width:640px){.tri,.duo{grid-template-columns:1fr}}.enc,tr,.tri,.duo{break-inside:avoid}
+.enc p,.cols p{margin:6px 0}.enc.ok{background:#F1F7F3;border-left-color:var(--ok)}.enc.ok .t{color:var(--ok)}
+.cols{display:grid;gap:14px;margin:16px 0}.cols.c2{grid-template-columns:1fr 1fr}.cols.c3{grid-template-columns:repeat(3,1fr)}.cols.c4{grid-template-columns:repeat(4,1fr)}.cols.c5,.cols.c6{grid-template-columns:repeat(3,1fr)}
+.cols>div>.enc{margin:0;height:100%}.cols table{margin:0}
+p.src{font-size:12.5px;color:var(--gris-moyen);line-height:1.5}
+td,th{vertical-align:top}
+@media(max-width:760px){.cols.c2,.cols.c3,.cols.c4,.cols.c5,.cols.c6{grid-template-columns:1fr}}
+table.frise{table-layout:fixed;font-size:13px}.enc h3{margin:2px 0 8px;font-family:Georgia,serif;color:var(--prune-fonce);font-size:16px}
+.cols>div>.enc{margin:0}
+</style></head><body>
+<header class="bandeau"><div class="wrap"><div class="chapitre">IOBSP NIVEAU 2 · BLOC 2 · JOURNÉE 4 — MODULE 1</div><h1>Les règles de bonne conduite</h1><p class="sous">Fiche mémo détaillée — connaissance du client, loyauté et transparence, obligations précontractuelles et contractuelles</p></div></header>
+<main class="wrap"><a class="dl" href="J4_M1_Fiche_memo.pdf" download>⬇ Télécharger la fiche mémo (PDF)</a>
+<h2>1 · Le principe</h2>
+<div class="enc"><p><b>Article L. 519-4-1 du code monétaire et financier</b> <i>— Les intermédiaires en opérations de banque et en services de paiement doivent se comporter d&#x27;une</i> <i>manière</i> <b>honnête, équitable, transparente et professionnelle</b> <i>, en tenant compte des</i> <b>droits et des intérêts des clients, y compris des clients potentiels</b> <i>. Un</i> <i>décret en Conseil d&#x27;État précise les conditions d&#x27;application.</i></p></div>
+<p>Trois mots à retenir de ce texte. <b>« Y compris potentiels»</b>: les obligations commencent au premier contact, pas à la signature. <b>« Transparente»</b>: ce que vous êtes, pour qui vous travaillez et comment vous êtes payé ne sont pas des informations privées. <b>« Professionnelle»</b>: la maladresse n&#x27;est pas une excuse.</p>
+<div class="enc"><p>Le décret annoncé a donné les articles R. 519-19 à R. 519-33, qui forment la section 3 du chapitre IX, intitulée « Règles de bonne conduite et d&#x27;organisation».</p></div>
+<h2>2 · Les quatre verbes, dans l&#x27;ordre</h2>
+<div class="cols c4"><div><div class="enc"><h3>Se présenter</h3><span class="t">R. 519-20</span><p>Identité · ORIAS et catégorie · réclamation et ACPR ·<br>participations &gt; 10% · exclusivité</p></div></div><div><div class="enc"><h3>S&#x27;enquérir</h3><span class="t">R. 519-21</span><p>Connaissances, expérience, situation financière, besoins — puis ressources, charges, prêts en cours</p></div></div><div><div class="enc"><h3>Expliquer</h3><span class="t">R. 519-22</span><p>Caractéristiques essentielles, adaptées au niveau du client</p></div></div><div><div class="enc"><h3>Écrire</h3><span class="t">R. 519-23</span><p>Recueil, analyse, recommandation motivée — papier ou support durable</p></div></div></div>
+<h2>3 · À qui ces règles s&#x27;appliquent-elles ?</h2>
+<table><thead><tr><th><b>Critère</b></th><th><b>Règle</b></th></tr></thead><tbody><tr><td><b>Catégorie d&#x27;IOBSP</b></td><td>Les règles de bonne conduite s&#x27;appliquent à <b>toutes</b> les catégories — courtier, mandataire exclusif, mandataire non exclusif, mandataire d&#x27;intermédiaire. Leur <b>contenu</b> varie: un mandataire exclusif déclare son exclusivité et le nom de son mandant; un courtier déclare l&#x27;absence d&#x27;exclusivité et communique la liste de ses partenaires sur demande</td></tr><tr><td><b>Qualité du client</b></td><td>L&#x27;article <b>R. 519-19</b> réserve les articles <b>R. 519-21, R. 519-22 et R. 519-23</b> au client, y compris potentiel, <b>personne physique</b></td></tr><tr><td><b>Moment</b></td><td>Dès le <b>premier contact</b>, y compris avec un client qui ne le deviendra jamais</td></tr></tbody></table>
+<h2>4 · Se présenter — article R. 519-20</h2>
+<table><thead><tr><th><b>Bloc</b></th><th><b>Contenu</b></th></tr></thead><tbody><tr><td><b>Identité</b></td><td>Nom ou dénomination sociale · adresse professionnelle</td></tr><tr><td><b>Immatriculation</b></td><td><b>Numéro d&#x27;immatriculation au registre unique (ORIAS)</b> et <b>catégorie</b>. Le registre est public: le client peut vérifier en ligne</td></tr><tr><td><b>Réclamations</b></td><td>Procédure de réclamation · coordonnées du service compétent · coordonnées de l&#x27; <b>ACPR</b></td></tr><tr><td><b>Liens capitalistiques</b></td><td>Courtier et mandataire non exclusif: établissements ayant pesé plus du tiers du chiffre d&#x27;affaires d&#x27;intermédiation, et participation &gt; 10% détenue par un établissement dans leur capital. Mandataire: participation qu&#x27;il détient lui-même dans un établissement, à la demande du client</td></tr><tr><td><b>Exclusivité</b></td><td>Existence d&#x27;une obligation contractuelle de travailler exclusivement avec un ou plusieurs établissements, et <b>nom</b> de ceux-ci. À défaut d&#x27;exclusivité: nom des établissements avec lesquels il travaille, <b>à la demande du client</b></td></tr></tbody></table>
+<div class="enc"><span class="t">LA QUESTION À LAQUELLE CES CINQ BLOCS RÉPONDENT</span><p>« Pour qui travaillez-vous vraiment ?» — le client ne la posera jamais à voix haute. C&#x27;est la <b>transparence</b> au sens de l&#x27;article L. 519-4-1.</p></div>
+<h2>5 · S&#x27;enquérir — article R. 519-21</h2>
+<p>Lorsque le contrat porte sur une <b>opération de crédit</b>, l&#x27;intermédiaire s&#x27;enquiert auprès du client, y compris potentiel, de ses <b>connaissances</b> et de son <b>expérience</b> en matière d&#x27;opérations de banque, ainsi que de sa <b>situation financière</b> et de ses <b>besoins</b>, de manière à pouvoir lui offrir des services, contrats ou opérations <b>adaptés à sa situation</b>.</p>
+<p>Il recueille <b>également</b> des informations relatives à ses <b>ressources</b> et à ses <b>charges</b> ainsi qu&#x27;aux <b>prêts en cours</b> qu&#x27;il a contractés, <b>permettant à l&#x27;établissement</b> <b>de crédit ou à la société de financement de vérifier sa solvabilité</b>.</p>
+<div class="cols c2"><div><div class="enc"><p><b>Premier recueil — pour vous</b><br>Connaissances · expérience · situation financière · besoins.<br><b>Finalité:</b> proposer une opération adaptée.</p></div></div><div><div class="enc"><p><b>Second recueil — pour le prêteur</b><br>Ressources · charges · prêts en cours.<br><b>Finalité:</b> permettre à l&#x27;établissement de <b>vérifier la solvabilité</b>.</p></div></div></div>
+<div class="enc al"><p><b>L&#x27;ERREUR QUI COÛTE LA QUESTION</b></p><p><b>L&#x27;IOBSP ne vérifie pas la solvabilité.</b> Le texte dit qu&#x27;il recueille des informations « permettant à l&#x27;établissement» de le faire. La vérification incombe au <b>prêteur</b>, au titre de l&#x27;article L. 312-16 du code de la consommation. L&#x27;intermédiaire est en amont de cette obligation; il ne s&#x27;y substitue pas et n&#x27;en décharge pas le prêteur.</p></div>
+<div class="enc"><span class="t">DEUX CONSÉQUENCES PRATIQUES</span><p>Un <b>questionnaire de recueil archivable</b> n&#x27;est pas une bonne pratique facultative: c&#x27;est la seule manière de prouver que le texte a été respecté. Un client qui <b>refuse de répondre</b> ne dispense de rien: il oblige à en tirer les conséquences et à <b>tracer</b> ce refus.</p></div>
+<h2>6 · Expliquer — article R. 519-22</h2>
+<p>L&#x27;intermédiaire présente au client, y compris potentiel, les <b>caractéristiques essentielles</b> du service, de l&#x27;opération ou du contrat proposé. Il <b>adapte le contenu</b> <b>et la forme</b> de ces explications au <b>niveau de connaissance et d&#x27;expérience</b> du client.</p>
+<div class="enc"><span class="t">POURQUOI R. 519-21 PRÉCÈDE R. 519-22</span><p>On demande d&#x27;abord <b>ce qu&#x27;il sait</b>, pour ajuster ensuite <b>ce qu&#x27;on lui dit</b>. Une explication techniquement exacte mais incompréhensible pour ce client-là <b>n&#x27;est pas une explication conforme</b>.</p></div>
+<div class="enc"><span class="t">LE PIÈGE DU MODULE — DEUX OBLIGATIONS À NE PAS CONFONDRE</span><table><thead><tr><th></th><th><b>Art. R. 519-22</b></th><th><b>Art. R. 519-27 à R. 519-33</b></th></tr></thead><tbody><tr><td><b>Situation dans le code</b></td><td>Sous-section 1 — règles communes</td><td><b>Sous-section 2 — « Règles SUPPLÉMENTAIRES applicables aux</b> <b>courtiers en opérations de banque et en services de paiement et à</b> <b>leurs mandataires»</b></td></tr><tr><td><b>Qui le doit</b></td><td><b>Tout</b> IOBSP, quelle que soit sa catégorie</td><td><b>Les courtiers et leurs mandataires seulement</b></td></tr><tr><td><b>Contenu</b></td><td>Présenter les caractéristiques essentielles, en adaptant contenu et forme</td><td>Analyser un <b>nombre suffisant de contrats</b> pour fonder une <b>analyse</b> <b>objective du marché</b> · recommander ou proposer un contrat adapté · fournir description et <b>comparaison</b> des contrats disponibles sur le marché · éclairer le client sur l&#x27;étendue de ses devoirs et obligations</td></tr></tbody></table><p><b>Tout IOBSP explique et met en garde; seuls les courtiers et leurs mandataires analysent le marché.</b> Un mandataire exclusif d&#x27;une banque n&#x27;y est pas tenu — et pour cause.</p></div>
+<h2>7 · Écrire et signer ses supports</h2>
+<table><thead><tr><th><b>Article</b></th><th><b>Obligation</b></th></tr></thead><tbody><tr><td><b>R. 519-23</b></td><td>Les <b>informations recueillies</b>, l&#x27; <b>analyse</b> conduite et, le cas échéant, la <b>recommandation et sa motivation</b> sont établies sur <b>papier ou tout autre</b> <b>support durable</b></td></tr><tr><td><b>R. 519-24</b></td><td><b>Toute publicité</b>, tout <b>document à usage professionnel</b> et toute <b>correspondance</b> émanant de l&#x27;intermédiaire mentionne son <b>nom ou sa</b> <b>dénomination sociale</b>, son <b>adresse professionnelle</b>, son <b>numéro d&#x27;immatriculation ORIAS</b> et sa <b>catégorie</b></td></tr></tbody></table>
+<div class="enc"><p><b>LE PREMIER MANQUEMENT QU&#x27;UN CONTRÔLEUR RELÈVE</b></p><p>Il ne suppose <b>aucune investigation</b>: il suffit de regarder une plaquette, un site, un courriel. Les constats portent régulièrement sur des documents où seule la <b>marque commerciale</b> d&#x27;un réseau apparaît, sans que le client puisse identifier l&#x27;entité juridique avec laquelle il traite.<br><b>Un dossier client irréprochable ne rattrape pas une plaquette non conforme</b>: ce sont deux obligations distinctes.</p></div>
+<h2>8 · Ce qui reste après la signature</h2>
+<p>Les informations précontractuelles doivent être conformes aux dispositions du <b>code de la consommation</b> relatives à l&#x27;information précontractuelle et aux contrats conclus à distance, aux articles <b>L. 222-1 et suivants</b>.</p>
+<p>La <b>procédure de réclamation</b> annoncée au premier contact doit exister réellement: service identifié, délais, traçabilité. Une procédure affichée mais inexistante est pire qu&#x27;une procédure absente, parce qu&#x27;elle a été promise.</p>
+<div class="enc"><span class="t">ARTICULATION AVEC LA RÉFORME DU 20 NOVEMBRE 2026</span><p>Ce module relève du <b>code monétaire et financier</b>, que l&#x27;ordonnance n° 2025-880 ne modifie pas: les articles L. 519-4-1 et R. 519-19 et suivants demeurent en l&#x27;état.<br>En revanche, le <b>service de conseil</b> créé par cette ordonnance pour le <b>crédit à la consommation</b> ajoute un régime propre, <b>distinct</b> à la fois des règles supplémentaires des articles R. 519-27 et suivants et du service de conseil de l&#x27;article L. 519-1-1: trois régimes voisins coexisteront.<br>Et le recueil de l&#x27;article R. 519-21 alimente l&#x27; <b>évaluation de la solvabilité</b> de l&#x27;article L. 312-16, dont le champ s&#x27;élargit à toutes les opérations entrant dans le régime — paiement fractionné, mini-crédits, découverts.</p></div>
+<div class="enc"><p><b>CE QUI TOMBE À L&#x27;EXAMEN</b></p><p>• Les quatre qualificatifs de l&#x27;article L. 519-4-1: <b>honnête, équitable, transparent, professionnel</b>.<br>• Les obligations valent dès le <b>client potentiel</b>.<br>•<br>• Le recueil de R. 519-21 en deux volets, et la finalité du second: <b>permettre à l&#x27;établissement</b> de vérifier la solvabilité.<br>• Les explications de R. 519-22 sont <b>adaptées</b> au niveau de connaissance et d&#x27;expérience du client.<br>• Formalisation sur <b>papier ou support durable</b> (R. 519-23).<br>• Mentions obligatoires des supports (R. 519-24): nom, adresse, ORIAS, catégorie.<br>• R. 519-22 ≠ R. 519-28: le premier vaut pour <b>tous</b> les IOBSP; le second appartient aux <b>règles supplémentaires réservées aux courtiers et à leurs</b> <b>mandataires</b>.<br>• R. 519-19: R. 519-21 à R. 519-23 visent le client <b>personne physique</b>.</p><div class="enc ok"><p>Seuils: plus de 10% (participation détenue par un établissement) · plus du tiers du chiffre d&#x27;affaires (établissements à nommer).</p></div></div>
+<div class="enc"><p>Sources vérifiées au 01/12/2026. Code monétaire et financier, art. L. 519-4-1 et R. 519-19 à R. 519-33 (section 3 « Règles de bonne conduite et d&#x27;organisation»; sous-section 2 « Règles</p></div>
+<p><i>s</i> <i>supplémentaires applicables aux courtiers … et à leurs mandataires», art. R. 519-27 à R. 519-33, R. 519-28 modifié par le décret n° 2019-1098 du 29 octobre 2019), créés par le</i> <i>décret n° 2012-101 du 26 janvier 2012 et entrés en vigueur le 15 janvier 2013 en application de l&#x27;arrêté du 20 décembre 2012, art. 1er · code de la consommation, art. L. 222-1 et</i> <i>suivants et L. 312-16 · ordonnance n° 2025-880 du 3 septembre 2025 · arrêté du 18 juillet 2022, annexe A. Les constats relatifs aux mentions des documents commerciaux sont issus</i> <i>d&#x27;une source secondaire, citée à titre illustratif de la pratique de contrôle. Les articles R. 519-19 et suivants ayant été modifiés à plusieurs reprises depuis 2012, vérifier la version en</i> <i>vigueur avant chaque diffusion.</i></p>
+</main>
+<footer>TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A</footer>
+</body></html>
